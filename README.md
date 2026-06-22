@@ -1,1 +1,1 @@
-# Checked-In-Experience-Clean-Simple-and-Functional
+Checked in and the room was clean, with a fairly simple bed setup that matched the price point. The kitchen area looked nice, though I didn’t end up using it. The directions for the door lock setup were clear, which was helpful. Overall, the environment setup was functional and met my basic needs.
